@@ -8,10 +8,11 @@ import Veteririan from "../assets/images/Veteririan.webp";
 import Accounting from "../assets/images/Accounting.webp";
 import Basketball from "../assets/images/Basketball_Tournament.webp";
 import Hoopkids from "../assets/images/hoopkids.webp";
+import MotoTrack from "../assets/images/mototrack-wiki.webp";
 
 export const projects = [
   {
-    id: 10,
+    id: 1,
     title: "ACLC Mandaue Technical System",
     role: "Full-stack",
     description:
@@ -23,7 +24,7 @@ export const projects = [
     featured: true,
   },
   {
-    id: 9,
+    id: 2,
     title: "PokeVault",
     role: "Frontend",
     description:
@@ -35,7 +36,7 @@ export const projects = [
     featured: true,
   },
   {
-    id: 12,
+    id: 3,
     title: "FDA Checker",
     role: "Hacktoberfest 2025",
     description:
@@ -47,7 +48,7 @@ export const projects = [
     featured: true,
   },
   {
-    id: 1,
+    id: 4,
     title: "Quantum Ordering",
     role: "Full-stack",
     description:
@@ -58,7 +59,7 @@ export const projects = [
     featured: true,
   },
   {
-    id: 8,
+    id: 5,
     title: "ViCo Spaces",
     role: "Collaboration",
     description:
@@ -69,7 +70,7 @@ export const projects = [
     featured: true,
   },
   {
-    id: 2,
+    id: 6,
     title: "Task Master",
     role: "Full-stack",
     description:
@@ -79,7 +80,7 @@ export const projects = [
     github: "https://github.com/ChristianAlicaba2002/Task-Master",
   },
   {
-    id: 11,
+    id: 7,
     title: "Basketball Tournament",
     role: "Full-stack",
     description:
@@ -89,7 +90,7 @@ export const projects = [
     github: "https://github.com/ChristianAlicaba2002/Basketball_Tournament-Frontend",
   },
   {
-    id: 3,
+    id: 8,
     title: "CrustyBytes",
     role: "Full-stack",
     description:
@@ -99,7 +100,7 @@ export const projects = [
     github: "https://github.com/ChristianAlicaba2002/CrustyBytes",
   },
   {
-    id: 4,
+    id: 9,
     title: "QuickBuy",
     role: "Full-stack",
     description:
@@ -109,7 +110,7 @@ export const projects = [
     github: "https://github.com/ChristianAlicaba2002/QuickBuy",
   },
   {
-    id: 5,
+    id: 10,
     title: "Veterinarian System",
     role: "Full-stack",
     description:
@@ -119,7 +120,7 @@ export const projects = [
     github: "https://github.com/ChristianAlicaba2002/Veterinarian_System_FrontEnd",
   },
   {
-    id: 6,
+    id: 11,
     title: "Waste Segregation",
     role: "Backend",
     description:
@@ -129,7 +130,7 @@ export const projects = [
     github: "https://github.com/ChristianAlicaba2002/Waste_Segregation",
   },
   {
-    id: 7,
+    id: 12,
     title: "Accounting System",
     role: "Backend",
     description:
@@ -139,7 +140,7 @@ export const projects = [
     github: "https://github.com/ChristianAlicaba2002/Accounting_System",
   },
   {
-    id: 8,
+    id: 13,
     title: "Hoopkids Basketball Tournament",
     role: "full-stack",
     description:
@@ -148,6 +149,18 @@ export const projects = [
     technologies: ["React.js", "TanStack Query","TanStack Router", "Express.js", "PostgreSQL","Supabase"],
     github: "https://github.com/ChristianAlicaba2002/basketball-schedule",
     live: "https://hoopkids.pages.dev",
+    featured: true,
+  },
+  {
+    id: 14,
+    title: "MotoTrack Wiki AI",
+    role: "Mobile Application",
+    description:
+      "Android app for motorcycle owners in the Philippines: track your bikes and mileage, log services, keep your OR/CR, license and insurance on your phone with renewal reminders, look up specs and DIY guides, and ask an AI mechanic.",
+    image: MotoTrack,
+    technologies: ["React Native", "Expo" , "TypeScript", "Firebase"],
+    github: "https://github.com/ChristianAlicaba2002/mototrack-wiki",
+    live: "https://expo.dev/accounts/reactexpodev/projects/mototrack-wiki/builds/b2e97810-1291-4204-9d5d-439596a3f42e",
     featured: true,
   },
 ];
