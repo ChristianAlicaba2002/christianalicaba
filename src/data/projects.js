@@ -9,6 +9,7 @@ import Accounting from "../assets/images/Accounting.webp";
 import Basketball from "../assets/images/Basketball_Tournament.webp";
 import Hoopkids from "../assets/images/hoopkids.webp";
 import MotoTrack from "../assets/images/mototrack-wiki.webp";
+import nearish from "../assets/images/nearish.webp";
 
 export const projects = [
   {
@@ -161,6 +162,17 @@ export const projects = [
     technologies: ["React Native", "Expo" , "TypeScript", "Firebase"],
     github: "https://github.com/ChristianAlicaba2002/mototrack-wiki",
     live: "https://expo.dev/accounts/reactexpodev/projects/mototrack-wiki/builds/b2e97810-1291-4204-9d5d-439596a3f42e",
+    featured: true,
+  },
+  {
+    id: 15,
+    title: "Nearish",
+    role: "Mobile Application",
+    description:
+      "Nearish helps you stay close to the people you care about. Follow a friend, they accept, and you see each other moving on a live map in real time. There are no group chats to scroll and no where are you texts.",
+    image: nearish,
+    technologies: ["React Native", "Expo" , "TypeScript", "Supabase", "PostgreSQL"],
+    github: "https://github.com/ChristianAlicaba2002/nearish",
     featured: true,
   },
 ];
